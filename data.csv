@@ -1,0 +1,16 @@
+platform,post_type,likes,comments,shares,day
+Instagram,photo,1500,200,300,Monday
+Instagram,video,3200,450,600,Wednesday
+Instagram,photo,980,120,150,Friday
+Twitter,text,450,80,200,Monday
+Twitter,image,1200,160,400,Thursday
+Twitter,video,2100,300,500,Saturday
+YouTube,video,8500,1200,900,Wednesday
+YouTube,video,12000,1800,1500,Friday
+YouTube,short,4500,600,700,Sunday
+Instagram,video,5600,800,950,Saturday
+Twitter,text,320,60,150,Tuesday
+YouTube,video,9800,1400,1100,Monday
+Instagram,photo,2100,280,400,Thursday
+Twitter,image,1800,220,480,Wednesday
+YouTube,short,6200,900,800,Friday
